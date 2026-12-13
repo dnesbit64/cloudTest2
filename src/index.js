@@ -12,6 +12,7 @@ export default {
 	async fetch(request, env, ctx) {
 		const url = new URL(request.url);
 		const key = url.pathname.slice(1);
+		console.log(`Request method: ${request.method}`);
 		if (request) {
 			switch (request.method) {
 				case "PUT":
