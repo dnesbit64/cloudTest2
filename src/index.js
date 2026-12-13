@@ -20,7 +20,7 @@ export default {
 					return new Response(`Put ${key} successfully!`);
 
 				default:
-					return new Response(`${request.method} is not allowed.`, {
+					return new Response(`${request.method} is not alloweddddd.`, {
 						status: 405,
 						headers: {
 							Allow: "PUT",
