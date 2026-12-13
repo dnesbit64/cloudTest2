@@ -11,22 +11,6 @@
 export default {
 	async fetch(request, env, ctx) {
 		const url = new URL(request.url);
-		const key = url.pathname.slice(1);
-
-		// PUT: Store the request body in R2
-		if (request.method === "PUT") {
-			await env.MY_BUCKET.put(key, request.body);
-			return new Response(`Put ${key} successfully!`);
-		}
-
-		// GET: Retrieve the object from R2
-		const object = await env.MY_BUCKET.get(key);
-		if (object === null) {
-			console.log("going to switch case");
-		}else{
-			return new Response(object.body);
-		}
-		
 		switch (url.pathname) {
 			case '/message':
 				return new Response('Hello, World!');
@@ -35,7 +19,5 @@ export default {
 			default:
 				return new Response('Not Found', { status: 404 });
 		}
-
-		
 	},
 };
