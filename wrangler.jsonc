@@ -17,6 +17,12 @@
 	"observability": {
 		"enabled": true
 	},
+	"r2_buckets": [
+		{
+			"binding": "storage1",
+			"bucket_name": "storage1"
+		}
+	],
 	"upload_source_maps": true
 	/**
 	 * Smart Placement
