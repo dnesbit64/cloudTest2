@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mnesb\\source\\repos\\dnesbit64\\cloudTest2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\wrangler.jsonc||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\wrangler.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\cloudflare.config.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\package.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\test\\index.spec.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.vscode\\settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\public\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\src\\index.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\node_modules\\.package-lock.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\vitest.config.mjs||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.prettierrc||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "index.spec.js",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\test\\index.spec.js",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\test\\index.spec.js",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\test\\index.spec.js",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\test\\index.spec.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-13T05:30:35.043Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "package.json",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\package.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\package.json",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\package.json",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\package.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T05:30:35.083Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "package-lock.json",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\package-lock.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\package-lock.json",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\package-lock.json",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\package-lock.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T05:30:35.148Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "cloudflare.config.ts",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\cloudflare.config.ts",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\cloudflare.config.ts",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\cloudflare.config.ts",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\cloudflare.config.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-12-13T05:30:30.182Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "wrangler.config.ts",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\wrangler.config.ts",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\wrangler.config.ts",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\wrangler.config.ts",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\wrangler.config.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2026-12-13T05:30:32.953Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "wrangler.jsonc",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\wrangler.jsonc",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\wrangler.jsonc",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\wrangler.jsonc",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\wrangler.jsonc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-13T05:30:33.213Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.editorconfig",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.editorconfig",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.editorconfig",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.editorconfig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-13T05:30:33.891Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "settings.json",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.vscode\\settings.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.vscode\\settings.json",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.vscode\\settings.json",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.vscode\\settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T05:30:35Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "index.html",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\public\\index.html",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\public\\index.html",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\public\\index.html",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\public\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2026-12-13T05:30:34.354Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "index.js",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\src\\index.js",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\src\\index.js",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\src\\index.js",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\src\\index.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-13T05:30:34.246Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": ".package-lock.json",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\node_modules\\.package-lock.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\node_modules\\.package-lock.json",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\node_modules\\.package-lock.json",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\node_modules\\.package-lock.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-13T05:30:34.193Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "vitest.config.mjs",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\vitest.config.mjs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\vitest.config.mjs",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\vitest.config.mjs",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\vitest.config.mjs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-13T05:30:34.14Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": ".prettierrc",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.prettierrc",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.prettierrc",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.prettierrc",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.prettierrc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-13T05:30:34.046Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.gitignore",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.gitignore",
+              "ToolTip": "C:\\Users\\mnesb\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.gitignore",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\cloudFareTest\\r2-worker\\holy-paper-4560\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-13T05:30:33.991Z",
+              "OwnerCaption": "%3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
