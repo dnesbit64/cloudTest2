@@ -37,7 +37,7 @@
 				const status = document.getElementById('status');
 				if (!file) return alert('Select a file first.');
 
-				const workerUrl = `https://royal-bar-de28.adienjax.workers.dev${encodeURIComponent(file.name)}`;
+				const workerUrl = `https://royal-bar-de28.adienjax.workers.dev/${encodeURIComponent(file.name)}`;
 
 				try {
 					status.textContent = 'Uploading...';
