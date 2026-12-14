@@ -10,6 +10,9 @@
 		<p>This page comes from a static asset stored at `public/index.html` as configured in `wrangler.jsonc`.</p>
 		<button id="button" type="button">Fetch a random UUID</button>
 		<output id="random" for="button"></output>
+		<input id="fileInput" type="file" />
+		<button id="uploadButton" type="button" onclick="uploadFile()">Upload File</button>
+		<p id="status"></p>
 		<script>
 			fetch('/message')
 				.then((resp) => resp.text())
@@ -27,6 +30,37 @@
 						random.textContent = text;
 					});
 			});
+
+
+			async function uploadFile() {
+				const file = document.getElementById('fileInput').files[0];
+				const status = document.getElementById('status');
+				if (!file) return alert('Select a file first.');
+
+				const workerUrl = `YOUR_WORKER_URL/${encodeURIComponent(file.name)}`;
+
+				try {
+					status.textContent = 'Uploading...';
+
+					const uploadRes = await fetch(workerUrl, {
+						method: 'PUT',
+						headers: {
+							'Content-Type': file.type
+						},
+						body: file
+					});
+
+					if (uploadRes.ok) {
+						const text = await uploadRes.text();
+						status.textContent = text; // Will show: "Put filename successfully!"
+					} else {
+						status.textContent = `Upload failed: ${uploadRes.status} ${uploadRes.statusText}`;
+					}
+				} catch (err) {
+					console.error(err);
+					status.textContent = 'Error uploading file (check console for CORS errors).';
+				}
+			}
 		</script>
 	</body>
 </html>
