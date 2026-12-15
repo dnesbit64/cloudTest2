@@ -12,6 +12,9 @@
 		<output id="random" for="button"></output>
 		<input id="fileInput" type="file" />
 		<button id="uploadButton" type="button" onclick="uploadFile()">Upload File</button>
+		<button onclick="loadFiles()">Refresh File List</button>
+		<ul id="fileList"></ul>
+		<p id="total"> Total Size:</p>
 		<p id="status"></p>
 		<script>
 			fetch('/message')
@@ -55,12 +58,42 @@
 						status.textContent = text; // Will show: "Put filename successfully!"
 					} else {
 						status.textContent = `Upload failed: ${uploadRes.status} ${uploadRes.statusText}`;
+						const errText = await uploadRes.text();
+						status.textContent = `Upload failed (${uploadRes.status}): ${errText}`;
 					}
 				} catch (err) {
 					console.error(err);
 					status.textContent = 'Error uploading file (check console for CORS errors).';
 				}
 			}
+			async function loadFiles() {
+				const res = await fetch("/list");
+				const files = await res.json();
+				const listEl = document.getElementById("fileList");
+
+				listEl.innerHTML = ""; // Clear old items
+				let totalSize = 0;
+				const totalSizeElem = document.getElementById("total");
+
+				for (const file of files) {
+					const li = document.createElement("li");
+					const link = document.createElement("a");
+					
+					link.href = `/${encodeURIComponent(file.name)}`;
+					file.size = file.size / 1000000000;
+					link.textContent = `${file.name} (${file.size} GB)`;
+					//link.target = "_blank"; // Opens file in a new tab
+					link.download = file.name; // Tells the browser to download the file instead of opening it
+					totalSize += file.size;
+
+					li.appendChild(link);
+					listEl.appendChild(li);
+				}
+				totalSizeElem.innerHTML = totalSizeElem.innerHTML + ` ${totalSize} GB`;
+			}
+
+			// Automatically load the list when the page opens
+			loadFiles();
 		</script>
 	</body>
 </html>

@@ -1,4 +1,7 @@
-import { defineConfig } from "cf/config";
+
+import { bindings, defineConfig } from "cf/config";
+import * as entrypoint from "./src/index.js" with { type: "cf-worker" };
+
 
 export default defineConfig({
 	worker: {
@@ -10,6 +13,10 @@ export default defineConfig({
 		entrypoint: "src/index.js",
 		observability: {
 			enabled: true,
+		},
+		env: {
+			// Connects env.MY_BUCKET in src/index.js to your "storage1" R2 bucket
+			MY_BUCKET: bindings.r2({ name: "storage1" }),
 		},
 	},
 });
