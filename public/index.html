@@ -40,7 +40,10 @@
 				const status = document.getElementById('status');
 				if (!file) return alert('Select a file first.');
 
-				const workerUrl = `https://royal-bar-de28.adienjax.workers.dev/${encodeURIComponent(file.name)}`;
+				let fileName = prompt("Enter a name for the file (or leave blank to use the original name):", file.name);
+				if (!fileName) fileName = file.name;
+
+				const workerUrl = `https://royal-bar-de28.adienjax.workers.dev/${encodeURIComponent(fileName)}`;
 
 				try {
 					status.textContent = 'Uploading...';
